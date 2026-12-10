@@ -44,3 +44,7 @@ CAN shares GPIO19/20 with native USB, so it is off by default. To enable it, add
 | `src/turkey.cpp` | Turkey drawing |
 
 If the display flickers or shimmers, lower `freq_write` in `include/LGFX_WS43.hpp` to 12-14 MHz.
+
+## License
+
+[MIT](LICENSE)
